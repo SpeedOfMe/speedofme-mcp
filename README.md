@@ -128,8 +128,8 @@ SpeedOf.Me has measured what we call Real-World Speed the same way since 2011. R
 blasting a fixed payload, the test downloads progressively larger samples, starting at 128 KB, until
 one takes longer than the sustain time (6 seconds by default), and reports the rate of that final
 sample. Upload works the same way in reverse, and latency and jitter come from 10 round-trip
-samples. Tests run against the nearest of over 200 edge locations, so an agent gets the same number a
-person would see in the browser.
+samples. Tests run against the most responsive of over 200 edge locations, measured the same way as
+the test a person runs in the browser.
 
 Every test also lands in your [dashboard](https://speedof.me/api/portal/) with geographic, device
 and platform breakdowns, and usage against your plan.
@@ -139,7 +139,7 @@ Details: [how it works](https://speedof.me/how-it-works).
 ## Requirements
 
 - Node.js 18 or newer
-- A SpeedOf.Me API account and secret (free tier available)
+- A SpeedOf.Me API account and secret (free trial: 30 days and 100 API calls, no credit card)
 
 ## About this repository
 
