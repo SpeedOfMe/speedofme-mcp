@@ -1,7 +1,7 @@
 # SpeedOf.Me MCP Server
 
 Official MCP server for [SpeedOf.Me](https://speedof.me). Lets an AI agent run a real internet
-speed test and read the result: download, upload, latency and jitter, measured against 130+ global
+speed test and read the result: download, upload, latency and jitter, measured against over 200 global
 edge servers.
 
 [![npm version](https://img.shields.io/npm/v/@speedofme/mcp.svg)](https://www.npmjs.com/package/@speedofme/mcp)
@@ -128,7 +128,7 @@ SpeedOf.Me has measured what we call Real-World Speed the same way since 2011. R
 blasting a fixed payload, the test downloads progressively larger samples, starting at 128 KB, until
 one takes longer than the sustain time (6 seconds by default), and reports the rate of that final
 sample. Upload works the same way in reverse, and latency and jitter come from 10 round-trip
-samples. Tests run against the nearest of 130+ edge locations, so an agent gets the same number a
+samples. Tests run against the nearest of over 200 edge locations, so an agent gets the same number a
 person would see in the browser.
 
 Every test also lands in your [dashboard](https://speedof.me/api/portal/) with geographic, device
